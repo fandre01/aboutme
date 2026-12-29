@@ -9,7 +9,7 @@ about:
       href: https://github.com/fandre01
     - icon: linkedin
       text: LinkedIn
-      href: https://www.linkedin.com/in/fabrice-andre-b795533b8
+      href: https://www.linkedin.com/in/fabrice-andre-data
 ---
 
 <!-- Write this in your own voice. A good About page can answer:
